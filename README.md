@@ -51,16 +51,14 @@ DocuMind separates the frontend, API layer, application services and RAG engine.
 flowchart TD
     U[User] <--> UI[HTML / CSS / JavaScript]
     UI <--> API[FastAPI - app.py]
-
     API --> DS[Document Service]
     DS --> RC[rag_components.py]
-
     API --> RP[rag_pipeline.py]
     RP --> RC
-
     RC --> CH[ChromaDB]
     RP --> LLM[Ollama - Qwen]
     RC --> EMB[Ollama - Nomic Embeddings]
+    
 ```
 
 ### RAG Workflow
