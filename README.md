@@ -10,27 +10,25 @@ DocuMind allows users to upload documents, ask questions in natural language, an
 
 ---
 
-## Application Preview
+
 ## Application Preview
 
 DocuMind provides a clean interface for uploading documents and interacting with your knowledge base through natural-language conversations.
 
 ### Dashboard
-
-![DocuMind Dashboard](assets/documind-dashboard.PNG)
+![DocuMind Dashboard](assets/documind%20dashboard.PNG)
 
 ### Document Upload
 
 Upload multiple documents and build your searchable knowledge base.
 
-![DocuMind Document Upload](assets/upload doc.PNG)
+![DocuMind Document Upload](assets/upload%20doc.PNG)
 
 ### Conversational Interface
 
 Ask questions and receive context-grounded responses from your uploaded documents.
 
-![DocuMind Chat Interface](assets/chat-interface.PNG)
-
+![DocuMind Chat Interface](assets/chat_interface.PNG)
 ---
 
 ## Key Features
