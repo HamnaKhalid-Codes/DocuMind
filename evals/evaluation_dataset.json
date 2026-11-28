@@ -1,0 +1,87 @@
+
+[
+  {
+    "id": 1,
+    "question": "In which year was Northstar Components founded?",
+    "reference_answer": "Northstar Components was founded in 2018.",
+    "reference_context": "Northstar Components is a fictional manufacturer founded in 2018.",
+    "expected_source": "RAG_Streamlit_Test_Document.docx"
+  },
+  {
+    "id": 2,
+    "question": "Which facility manufactures control panels?",
+    "reference_answer": "The Faisalabad facility manufactures control panels.",
+    "reference_context": "The Lahore facility assembles sensors, while the Faisalabad facility manufactures control panels.",
+    "expected_source": "RAG_Streamlit_Test_Document.docx"
+  },
+  {
+    "id": 3,
+    "question": "How many inspection points must each finished sensor pass?",
+    "reference_answer": "Each finished sensor must pass a 12-point inspection.",
+    "reference_context": "Every finished sensor must pass a 12-point inspection.",
+    "expected_source": "RAG_Streamlit_Test_Document.docx"
+  },
+  {
+    "id": 4,
+    "question": "What is the minimum stock level for sensor housings?",
+    "reference_answer": "The minimum stock level for sensor housings is 500 units.",
+    "reference_context": "The minimum stock level for sensor housings is 500 units.",
+    "expected_source": "RAG_Streamlit_Test_Document.docx"
+  },
+  {
+    "id": 5,
+    "question": "How quickly should customer support acknowledge a service request?",
+    "reference_answer": "Customer support should acknowledge a service request within one business day.",
+    "reference_context": "Customer support acknowledges a service request within one business day.",
+    "expected_source": "RAG_Streamlit_Test_Document.docx"
+  },
+  {
+    "id": 6,
+    "question": "What is the standard supplier lead time?",
+    "reference_answer": "The standard supplier lead time is 14 calendar days.",
+    "reference_context": "Standard supplier lead time is 14 calendar days.",
+    "expected_source": "RAG_Streamlit_Test_Document.docx"
+  },
+  {
+    "id": 7,
+    "question": "What is Standard RAG?",
+    "reference_answer": "Standard RAG embeds a user query, retrieves relevant documents from a vector database, and provides the retrieved context to an LLM to generate a grounded answer.",
+    "reference_context": "A user query is embedded, relevant documents are retrieved from a vector database, and the LLM generates an answer grounded in that context.",
+    "expected_source": "10 RAG Architectures.pdf"
+  },
+  {
+    "id": 8,
+    "question": "What is Agentic RAG?",
+    "reference_answer": "Agentic RAG combines RAG with autonomous decision-making. The agent can decide what to retrieve, whether to retrieve, which tools to call, and how many steps to take.",
+    "reference_context": "The system behaves like an agent that can decide what to retrieve, whether to retrieve, which tools to call, and how many steps to take.",
+    "expected_source": "10 RAG Architectures.pdf"
+  },
+  {
+    "id": 9,
+    "question": "What is RAG with Memory?",
+    "reference_answer": "RAG with Memory incorporates past interactions or stored user context into retrieval. Its memory can include conversation history, user preferences, and past queries.",
+    "reference_context": "Extends RAG by incorporating past interactions or stored user context into retrieval. The system remembers conversation history, user preferences, and past queries.",
+    "expected_source": "10 RAG Architectures.pdf"
+  },
+  {
+    "id": 10,
+    "question": "What is Self-RAG?",
+    "reference_answer": "Self-RAG allows the model to evaluate its own output and retrieval quality. It can decide whether retrieval is needed, critique retrieved documents, and refine or retrieve again before answering.",
+    "reference_context": "The model evaluates its own output and retrieval quality. It can decide whether retrieval is needed, critique retrieved documents, and refine or re-retrieve before answering.",
+    "expected_source": "10 RAG Architectures.pdf"
+  },
+  {
+    "id": 11,
+    "question": "What is Corrective RAG?",
+    "reference_answer": "Corrective RAG detects irrelevant or low-quality retrieved documents, filters or reranks them, and may search again to improve retrieval quality.",
+    "reference_context": "The system detects irrelevant or low-quality documents, filters or re-ranks them, and may re-query before answering.",
+    "expected_source": "10 RAG Architectures.pdf"
+  },
+  {
+    "id": 12,
+    "question": "What is XAI RAG?",
+    "reference_answer": "XAI RAG focuses on making RAG outputs explainable by showing retrieved sources, providing reasoning traces, and justifying answers with evidence.",
+    "reference_context": "The system shows retrieved sources, provides reasoning traces, and justifies answers with evidence.",
+    "expected_source": "10 RAG Architectures.pdf"
+  }
+]
