@@ -6,7 +6,7 @@
 
 DocuMind allows users to upload documents, ask questions in natural language, and receive contextual answers grounded in their files.
 
-**[View Repository](https://github.com/YOUR_USERNAME/DocuMind)**
+**[View Repository](https://github.com/HamnaKhalid-Codes/DocuMind)**
 
 ---
 
